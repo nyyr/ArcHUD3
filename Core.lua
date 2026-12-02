@@ -752,7 +752,8 @@ function ArcHUD:TargetUpdate(event, arg1)
 		self:UpdateRaidTargetIcon()
 		self:PLAYER_FLAGS_CHANGED("target")
 
-		if(self.BlizzTargetHidden and not self.updating) then
+		-- Only on a real target change: TargetUpdate also runs every second from UpdateTargetTarget (#118)
+		if(self.BlizzTargetHidden and not self.updating and event == "PLAYER_TARGET_CHANGED") then
 			if(UnitIsEnemy("target", "player")) then
 				PlaySound(SOUNDKIT.IG_CREATURE_AGGRO_SELECT) -- igCreatureAggroSelect
 			elseif(UnitIsFriend("player", "target")) then
@@ -766,7 +767,7 @@ function ArcHUD:TargetUpdate(event, arg1)
 	else
 		-- We didn't have anything targeted or ArcHUD is disabled so lets hide the
 		--   target frame again
-		if(self.BlizzTargetHidden and not self.updating) then
+		if(self.BlizzTargetHidden and not self.updating and event == "PLAYER_TARGET_CHANGED") then
 			PlaySound(SOUNDKIT.INTERFACE_SOUND_LOST_TARGET_UNIT) -- INTERFACESOUND_LOSTTARGETUNIT
 		end
 		if (self.TargetHUD.locked) then
