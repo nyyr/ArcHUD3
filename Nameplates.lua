@@ -19,15 +19,8 @@ function ArcHUD:InitNameplate(this, unit)
 
 	this:RegisterForClicks("AnyUp")
 	this:SetAttribute("*type1", "target")
-	this:SetAttribute("*type2", "menu")
+	this:SetAttribute("*type2", "togglemenu")
 	this:SetAttribute("unit", this.unit)
-	this.menu = function(self)
-		local unit = ArcHUD:strcap(self.unit).."FrameDropDown"
-		local dd = _G[unit]
-		if (dd) then
-			ToggleDropDownMenu(1, nil, dd, "cursor", 0, 0)
-		end
-	end
 
 	this.OnEnter = function(self)
 		if(SpellIsTargeting()) then
@@ -126,7 +119,7 @@ end
 --
 -- Nameplates are SecureUnitButtonTemplate buttons (see AH_CreateNameplate in
 -- Frames.lua), so Show()/Hide() are protected: calling them while in combat
--- lockdown raises ADDON_ACTION_BLOCKED (#112). This can fire from the
+-- lockdown raises ADDON_ACTION_BLOCKED. This can fire from the
 -- UpdateTargetPower/UpdateTargetTarget timers mid-fight.
 --
 -- Enable()/Disable() are safe to call directly - they are overridden above and

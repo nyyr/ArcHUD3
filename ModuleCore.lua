@@ -818,7 +818,7 @@ function ArcHUD.modulePrototype:UpdateColor(color)
 	-- While ghost mode runs it owns the ring colour (grey). Module enable order is
 	-- undefined, so Power's OnModuleUpdate could otherwise repaint the ghost ring
 	-- with the power colour after GhostMode() greyed it - the reload-while-ghosted
-	-- race in #108. GhostMode sets grey via the frame method self.f:UpdateColor(),
+	-- race. GhostMode sets grey via the frame method self.f:UpdateColor(),
 	-- which this guard does not block.
 	if(self.f and self.f.syncPulse and self.f.syncPulse:IsPlaying()) then return end
 
@@ -850,7 +850,7 @@ end
 -- powerType may be nil (e.g. UnitPowerType() on a unit that just died or went
 -- out of range), and PowerBarColor has no entry for every power type, so both
 -- accessors must fall back rather than return nil - callers index .r/.g/.b
--- directly. See issue #113.
+-- directly.
 ----------------------------------------------
 local UNKNOWN_POWER_COLOR = { r = 1.00, g = 1.00, b = 1.00 }
 

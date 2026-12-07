@@ -752,7 +752,7 @@ function ArcHUD:TargetUpdate(event, arg1)
 		self:UpdateRaidTargetIcon()
 		self:PLAYER_FLAGS_CHANGED("target")
 
-		-- Only on a real target change: TargetUpdate also runs every second from UpdateTargetTarget (#118)
+		-- Only on a real target change: TargetUpdate also runs every second from UpdateTargetTarget
 		if(self.BlizzTargetHidden and not self.updating and event == "PLAYER_TARGET_CHANGED") then
 			if(UnitIsEnemy("target", "player")) then
 				PlaySound(SOUNDKIT.IG_CREATURE_AGGRO_SELECT) -- igCreatureAggroSelect
@@ -763,6 +763,7 @@ function ArcHUD:TargetUpdate(event, arg1)
 			end
 		end
 
+		self:SetNameplateVisible(self.Nameplates.target, true) -- hidden on target loss
 		self.Nameplates.target:Enable()
 	else
 		-- We didn't have anything targeted or ArcHUD is disabled so lets hide the

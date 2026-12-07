@@ -111,7 +111,7 @@
 						animation's OnFinished runs at every 1s loop boundary, not just
 						when the pulse stops. It used to force destAlpha = -1 and re-call
 						SetRingAlpha, which restarted the 0.5s applyAlpha ramp once per
-						second against the OnUpdate above - the 1Hz flicker in #108.
+						second against the OnUpdate above - the 1Hz flicker.
 						Restoring alpha after the pulse is GhostMode()'s job instead.
 					-->
 				</Scripts>

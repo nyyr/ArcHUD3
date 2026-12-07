@@ -46,8 +46,11 @@ function ArcHUD:HideBlizzardTarget(show)
 		TargetFrame:UnregisterAllEvents()
 		TargetFrame:Hide()
 		
-		ComboFrame:UnregisterAllEvents()
-		ComboFrame:Hide()
+		-- Retail has no ComboFrame
+		if ComboFrame then
+			ComboFrame:UnregisterAllEvents()
+			ComboFrame:Hide()
+		end
 	else
 		TargetFrame:RegisterAllEvents()
 		if ArcHUD.classic then
@@ -56,7 +59,9 @@ function ArcHUD:HideBlizzardTarget(show)
 			UnitFrame_Update(TargetFrame, false)
 		end
 
-		if ArcHUD.isForever then
+		if not ComboFrame then
+			-- nothing to restore
+		elseif ArcHUD.isForever then
 			-- Forever's ComboFrame is a mixin; re-register only what its OnLoad does
 			ComboFrame:RegisterEvent("PLAYER_TARGET_CHANGED")
 			ComboFrame:RegisterUnitEvent("UNIT_POWER_FREQUENT", "player")

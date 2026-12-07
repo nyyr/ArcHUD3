@@ -1169,7 +1169,7 @@ function ArcHUDRingTemplate:SetRingAlpha(destAlpha, instant)
 
 	-- Ghost mode's syncPulse owns this ring's alpha while it runs: it writes every
 	-- frame from its OnUpdate script. Writing here as well makes the two fight and
-	-- the ring visibly strobes (#108) - worst on Midnight, where a secret destAlpha
+	-- the ring visibly strobes - worst on Midnight, where a secret destAlpha
 	-- drives the interpolator below and so writes every frame.
 	-- GhostMode() clears destAlpha when it stops the pulse, so the next tick
 	-- re-applies the real alpha.
@@ -1430,7 +1430,7 @@ function ArcHUDRingTemplate:GhostMode(state, unit)
 			fh.f.syncPulse:Stop()
 			-- The pulse left the ring at an arbitrary alpha and SetRingAlpha was
 			-- suppressed while it ran, so destAlpha no longer reflects the ring.
-			-- Clear it to guarantee the next SetRingAlpha actually applies (#108).
+			-- Clear it to guarantee the next SetRingAlpha actually applies.
 			fh.f.destAlpha = -1
 			if ArcHUD.isMidnight then
 				-- In Midnight, keep original rings empty - StatusBar handles display
