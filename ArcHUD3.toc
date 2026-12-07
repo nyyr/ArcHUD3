@@ -1,4 +1,4 @@
-## Interface: 120100
+## Interface: 120107
 ## Title: ArcHUD3
 ## Notes: Smooth combat HUD based on ArcHUD2
 ## Author: nyyr, Nenie, rookdorf
