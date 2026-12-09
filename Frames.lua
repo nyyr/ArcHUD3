@@ -138,7 +138,6 @@ local function AH_CreateMoverFrame(parent, name, size, point, origpoint)
 
 	f:SetScript("OnDragStart", function(self)
 		if(not self:GetParent().locked) then
-			self:GetParent():ClearAllPoints()
 			self:GetParent():StartMoving()
 		end
 	end)
