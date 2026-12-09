@@ -6,7 +6,7 @@ Guidance for AI agents working in this repository. ArcHUD3 is a World of Warcraf
 
 | Path | Purpose |
 |---|---|
-| `ArcHUD3.toc` | Mainline/retail TOC (`## Interface: 120100`, currently tracking Midnight 12.0.x) |
+| `ArcHUD3.toc` | Mainline/retail TOC (`## Interface: 120107`, currently tracking Midnight 12.1.x) |
 | `ArcHUD3_Vanilla.toc` | Classic Era / Anniversary (`Interface: 11509`), loads `embeds-vanilla.xml` + `Rings/Rings-classic.xml` |
 | `ArcHUD3_TBC.toc` | Classic TBC (`Interface: 20506`) |
 | `ArcHUD3_Wrath.toc` | Classic Wrath (`Interface: 30405`) |
