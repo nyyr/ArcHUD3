@@ -817,7 +817,8 @@ function ArcHUDRingTemplate:SetValue(value, fadeTime, startFadeTime, startValue)
 			value = self.maxValue
 		end
 		if value <= 0 then
-			value = self.maxValue / 10000 -- "small", not 0
+			-- "Small", not 0 - except where that sliver would show as a stray chip.
+			value = (self.statusBar or self.emptyDrawsNothing) and 0 or self.maxValue / 10000
 		end
 	end
 	-- If value is secret, skip bounds checking and use directly

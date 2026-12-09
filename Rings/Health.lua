@@ -222,6 +222,7 @@ function module:OnModuleEnable()
 		
 		self.frames[1].nextRingPart = self.frames[2]
 		
+		self.frames[2].emptyDrawsNothing = true
 		self.frames[2]:SetStartAngle(self.frames[1].angle)
 		self.frames[2]:SetMax(10)
 		self.frames[2]:SetValue(0, 0)
@@ -360,6 +361,7 @@ function module:UpdateHealth(event, arg1)
 						self.frames[1] = self.f
 						self.frames[2] = self:CreateRing(false, ArcHUDFrame)
 						self.frames[1].nextRingPart = self.frames[2]
+						self.frames[2].emptyDrawsNothing = true
 						self.frames[2]:SetStartAngle(self.frames[1].angle)
 						self.frames[2]:SetMax(10)
 						self.frames[2]:SetValue(0, 0)
