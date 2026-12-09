@@ -146,6 +146,8 @@ L["TOOLTIP"] = {
 	NPTARGET	= "切换可点击目标的姓名板。\n注：此选项仅在目标框架可见时生效(见显示选项)。",
 	NPTOT		= "切换可点击目标的目标的姓名板。\n注：此选项仅在目标框架可见时生效(见显示选项)。",
 	NPTOTOT		= "切换可点击目标的目标的目标的姓名板。\n注：此选项仅在目标框架可见时生效(见显示选项)。",
+	NPCOMBAT	= "Keep nameplates clickable when entering combat instead of disabling their mouse input.\n"..
+		"Player and pet nameplates stay clickable only if they were already active when combat started.",
 	HOVERMSG	= "切换显示当鼠标激活启用一条聊天消息",
 	HOVERDELAY	= "悬停在玩家/宠物姓名板上所需要激活的秒数",
 	

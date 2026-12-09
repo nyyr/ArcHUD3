@@ -44,12 +44,11 @@ function ArcHUD:InitNameplate(this, unit)
 		end
 	end
 	this.OnEvent = function(self, event)
-		-- no change if disabled and if nameplates are active in combat anyway
-		if(self.disabled or ArcHUD.db.profile.NameplateCombat) then return end
-		
+		if(self.disabled) then return end
+
 		if(event == "PLAYER_REGEN_ENABLED") then
 			self:Enable()
-		elseif(event == "PLAYER_REGEN_DISABLED") then
+		elseif(event == "PLAYER_REGEN_DISABLED" and not ArcHUD.db.profile.NameplateCombat) then
 			self:Disable()
 		end
 	end

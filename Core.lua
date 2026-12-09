@@ -85,6 +85,7 @@ ArcHUD.defaults = {
 		Nameplate_target = false,
 		Nameplate_targettarget = false,
 		Nameplate_targettargettarget = false,
+		NameplateCombat = false,
 		HoverMsg = false,
 		HoverDelay = 1.5,
 		Scale = 1.0,

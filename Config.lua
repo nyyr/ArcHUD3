@@ -550,6 +550,19 @@ ArcHUD.configOptionsTableCore = {
 					name		= L["TEXT"]["NPHINT"],
 					order		= 1,
 				},
+				NameplateCombat = {
+					type		= "toggle",
+					name		= L["TEXT"]["NPCOMBAT"],
+					desc		= L["TOOLTIP"]["NPCOMBAT"],
+					order		= 2,
+					width		= "full",
+					get			= function ()
+						return ArcHUD.db.profile.NameplateCombat
+					end,
+					set			= function (info, v)
+						ArcHUD.db.profile.NameplateCombat = v
+					end,
+				},
 				-- Separator
 				NameplatePlayerSep = {
 					type		= "header",

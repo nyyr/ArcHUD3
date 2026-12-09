@@ -149,7 +149,8 @@ L["TOOLTIP"] = {
 		"HINWEIS: Diese Option hat nur einen Effekt, wenn der Zieleinheiten-Rahmen angezeigt wird (siehe Anzeige-Optionen).",
 	NPTOTOT		= "(De-)Aktiviert Interaktion mit Ziel-des-Ziel-des-Ziels-Namensschild.\n"..
 		"HINWEIS: Diese Option hat nur einen Effekt, wenn der Zieleinheiten-Rahmen angezeigt wird (siehe Anzeige-Optionen).",
-	NPCOMBAT	= "Toggle always enabling clickable nameplates when entering combat", -- TODO: obsolete
+	NPCOMBAT	= "Keep nameplates clickable when entering combat instead of disabling their mouse input.\n"..
+		"Player and pet nameplates stay clickable only if they were already active when combat started.",
 	HOVERMSG	= "Schaltet Anzeige einer Chat-Nachricht ein/aus wenn Mauseingabe aktiviert wird",
 	HOVERDELAY	= "Anzahl der Sekunden, die die Maus über den Spieler/Begleiter-Namensschildern schweben muss, um diese zu aktivieren",
 	

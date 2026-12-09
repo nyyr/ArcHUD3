@@ -145,6 +145,8 @@ L["TOOLTIP"] = {
 	NPTARGET	= "Toggle clickable target's nameplate.\nNOTE: This option only takes effect if the Target Frame is visible (see Display Options).",
 	NPTOT		= "Toggle clickable target's target nameplate.\nNOTE: This option only takes effect if the Target Frame is visible (see Display Options).",
 	NPTOTOT		= "Toggle clickable target's target's target nameplate.\nNOTE: This option only takes effect if the Target Frame is visible (see Display Options).",
+	NPCOMBAT	= "Keep nameplates clickable when entering combat instead of disabling their mouse input.\n"..
+		"Player and pet nameplates stay clickable only if they were already active when combat started.",
 	HOVERMSG	= "Toggle displaying of a chat message when mouse input is enabled",
 	HOVERDELAY	= "Amount of seconds needed to hover above the player/pet nameplate to activate it",
 	
